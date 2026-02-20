@@ -1,0 +1,85 @@
+*{
+    margin: 0px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: border-box;
+}
+
+.top-section{
+    background-color: rgb(124, 124, 245);
+    height: 10vh;
+
+}
+
+.game-name{
+    color: black;
+    text-align: center;
+    font-size: 5vmin;
+    padding: 1.7vmin;
+}
+
+.game-btns{
+    height: 30vh;
+    background-color: rgb(214, 135, 79);
+    display: flex;
+    justify-content: center;
+    gap: 3vmin;
+    padding-top: 5vmin;
+}
+.game-btn:hover{
+    cursor: pointer;
+    background-color: rgb(18, 5, 120);
+    border-radius: 50%;
+    height: 30vmin;
+    width: 30vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    border-radius: 50%; 
+    border: none; 
+    height: 29vmin;
+    width: 29vmin;
+    box-shadow: 0 0 2vmin 1vmin rgb(99, 96, 96);
+    border: 2px solid rgb(103, 95, 95);
+}
+
+.scorecard{
+    background-color: rgb(214, 135,79  );
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3vmin;
+    text-align: center;
+     font-size: 8vmi;
+}
+
+.score{
+     font-size: 4vmin;
+     font-weight: bold;
+     gap: 5vmin;
+     display: flex;
+}
+
+#user-score{
+    color: blue;
+     font-size: 8vmin;
+}
+
+#com-score{
+    color: red;
+    font-size: 8vmin;
+}
+
+.turn-msg{
+    font-size: 4vmin;
+    background-color: azure;
+    height: 5vmin;
+    padding-left: 5vmin;
+    padding-right: 5vmin;
+    text-align: center;
+    border-radius: 2vmin;
+}
